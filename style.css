@@ -381,25 +381,30 @@ nav ul li a:hover{
 
 }
 
-.hero-right img{
 
-    width:380px;
-
-    height:380px;
-
-    object-fit:cover;
-
-    border-radius:50%;
-
-    border:8px solid #2563eb;
-
-    box-shadow:
-
-    0 0 30px rgba(59,130,246,.35);
-
-    transition:.4s;
-
+.hero-right{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
 }
+
+.hero-right img{
+    width:380px;
+    height:380px;
+    object-fit:contain;
+    object-position:center;
+    border-radius:50%;
+    border:8px solid #2563eb;
+    background:#0f172a;
+    box-shadow:0 0 30px rgba(59,130,246,.35);
+    transition:.4s;
+}
+
+.hero-right img:hover{
+    transform:scale(1.05);
+}
+
 
 .hero-right img:hover{
 
@@ -1137,4 +1142,120 @@ nav ul li a.active{
 
     color:#3b82f6;
 
+}
+
+
+/* ================= PROJECT GITHUB BUTTON ================= */
+
+.project-buttons {
+    margin-top: 18px;
+}
+
+.project-github-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 8px 16px;
+    font-size: 13px;
+    font-weight: 500;
+
+    border-radius: 6px;
+    background: #2563eb;
+    color: #ffffff;
+
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.project-github-btn i {
+    font-size: 15px;
+}
+
+.project-github-btn:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+/* Responsive Navbar Fix */
+@media screen and (max-width: 1100px) {
+    header {
+        position: relative !important;
+        height: auto !important;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        padding: 15px 10px;
+    }
+
+    nav a {
+        font-size: 13px;
+        padding: 5px 7px;
+    }
+
+    nav .logo {
+        width: 100%;
+        text-align: center;
+        margin-bottom: 8px;
+    }
+}
+
+/* Prevent content from hiding behind sticky navigation */
+html {
+    scroll-padding-top: 20px;
+}
+
+/* ================= CERTIFICATE LINKS ================= */
+
+.card h4 a {
+
+    color: inherit;
+
+    text-decoration: none;
+
+    font-size: inherit;
+
+    font-weight: inherit;
+
+    transition: .3s;
+
+}
+
+.card h4 a:hover {
+
+    color: #3b82f6;
+
+}
+
+/* ================= CONTACT PROFILE LINKS ================= */
+
+.contact-box a:not(.btn) {
+    color: #e2e8f0;
+    text-decoration: none;
+    font-weight: 500;
+    transition: .3s ease;
+}
+
+.contact-box a:not(.btn):hover {
+    color: #60a5fa;
+    text-decoration: underline;
+}
+
+/* Footer text */
+footer p {
+    color: #cbd5e1;
+}
+
+footer a {
+    color: #e2e8f0;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #60a5fa;
 }
